@@ -3,6 +3,9 @@
 > **Local, evidence-based context handoff system & Python SDK for autonomous AI coding agents.**  
 > Eliminates context loss, prevents repeated failed approaches, and enables seamless cross-session task continuation using local SLM classification and LLM synthesis.
 
+Test PyPI : https://test.pypi.org/project/context-provider/
+linkedin post : https://www.linkedin.com/feed/update/urn:li:activity:7525590899368611841/
+
 ---
 
 [![PyPI Version](https://img.shields.io/pypi/v/context-provider.svg?color=blue)](https://pypi.org/project/context-provider/)
@@ -232,7 +235,7 @@ pip install "context-provider[all]"
 
 ### From Source (for local development)
 ```bash
-git clone https://github.com/your-username/context_provider.git
+git clone https://github.com/VenkateshBuddhi/context_provider.git
 cd context_provider
 
 # Install dependencies into virtual environment using uv
