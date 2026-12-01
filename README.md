@@ -3,8 +3,9 @@
 > **Local, evidence-based context handoff system & Python SDK for autonomous AI coding agents.**  
 > Eliminates context loss, prevents repeated failed approaches, and enables seamless cross-session task continuation using local SLM classification and LLM synthesis.
 
-Test PyPI : https://test.pypi.org/project/context-provider/
-linkedin post : https://www.linkedin.com/feed/update/urn:li:activity:7525590899368611841/
+> Test PyPI : https://test.pypi.org/project/context-provider/
+
+> linkedin post : https://www.linkedin.com/feed/update/urn:li:activity:7525590899368611841/
 
 ---
 
